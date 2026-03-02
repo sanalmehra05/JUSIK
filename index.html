@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jusic Korean Restaurant | Authentic K-BBQ</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo+Condensed:wght@700&family=Inter:wght@300;400&family=Montserrat:wght@900&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <div class="logo-circle">
+                    <i class="fa-solid fa-user-chef"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-name">JUSIK</span>
+                    <span class="logo-sub">KOREAN RESTAURANT</span>
+                </div>
+            </div>
+
+            <nav class="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#drinks" class="nav-link">Drinks</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="order.html" class="nav-link" style="color: var(--accent-red);">Order Online</a>
+                <a href="#reservation" class="btn btn-primary nav-cta desktop-cta">BOOK A TABLE</a>
+            </nav>
+
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">MEATS FOR YOUR HAPPINESS</h1>
+            <p class="hero-subtitle">Authentic Korean BBQ in West Melbourne.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#takeaway" class="btn btn-outline">Order Takeaway</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spin Text Section -->
+    <section class="spin-section">
+        <div class="container">
+            <h2 class="spin-text" id="spinText">
+                <span class="line">JUSIK</span>
+            </h2>
+        </div>
+    </section>
+
+    <!-- Menu Section (Core UI) -->
+    <section id="menu" class="menu-section container">
+        <div class="menu-grid">
+
+            <!-- Column 1: K-BBQ SET -->
+            <div class="menu-col">
+                <div class="menu-box">
+                    <h2 class="box-title">K-BBQ <br><span class="box-subtitle">Meats for your happiness<br>(Each for
+                            2ppl)</span></h2>
+
+                    <div class="category-header">KOREAN BBQ SET</div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">MARINATED GALBI <i
+                                    class="fa-regular fa-thumbs-up icon-accent"></i></span>
+                            <span class="item-price">99 <button class="add-to-cart-btn" data-name="MARINATED GALBI"
+                                    data-price="99"><i class="fa-solid fa-plus"></i></button></span>
+                        </div>
+                        <p class="item-desc">Premium sliced short rib (boneless)</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">MEAT OF THE DAY <i
+                                    class="fa-regular fa-thumbs-up icon-accent"></i></span>
+                            <span class="item-price">99 <button class="add-to-cart-btn" data-name="MEAT OF THE DAY"
+                                    data-price="99"><i class="fa-solid fa-plus"></i></button></span>
+                        </div>
+                        <p class="item-desc">Chef's premium meat selection</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">PORK BELLY</span>
+                            <span class="item-price">85 <button class="add-to-cart-btn" data-name="PORK BELLY"
+                                    data-price="85"><i class="fa-solid fa-plus"></i></button></span>
+                        </div>
+                        <p class="item-desc">Thick sliced pork belly</p>
+                    </div>
+
+                    <div class="callout-box">
+                        <p class="callout-title">ALL BBQ SET SERVES WITH:</p>
+                        <ul class="callout-list">
+                            <li>- HALF SIZE CRISPY CHICKEN</li>
+                            <li>- SMALL CORN CHEESE</li>
+                            <li>- PICKLED VEGETABLE</li>
+                            <li>- CARRAEE KIMCHI</li>
+                            <li>- SPICY FISH CAKE</li>
+                            <li>- DIPPING SAUCE</li>
+                            <li>- GREEN SALAD</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 2: CLASSIC K & PAN CAKE -->
+            <div class="menu-col">
+                <div class="menu-box">
+                    <h2 class="box-title">CLASSIC K <br><span class="box-subtitle">Authentic K Dishes</span></h2>
+
+                    <div class="category-header">CLASSIC KOREAN</div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">SPICY SEA SNAIL NOODLES</span>
+                            <span class="item-price">49 <button class="add-to-cart-btn"
+                                    data-name="SPICY SEA SNAIL NOODLES" data-price="49"><i
+                                        class="fa-solid fa-plus"></i></button></span>
+                        </div>
+                        <p class="item-desc">Sea snail, assorted vegetables, noodles, spicy sauce</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">CHEESE BUL-DAK</span>
+                            <span class="item-price">34 <button class="add-to-cart-btn" data-name="CHEESE BUL-DAK"
+                                    data-price="34"><i class="fa-solid fa-plus"></i></button></span>
+                        </div>
+                        <p class="item-desc">Super spicy chicken thigh with melted cheese</p>
+                    </div>
+
+                    <div class="category-header mt-4">MODERN-K / PAN CAKE</div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">KIMCHI LOADED FRIES</span>
+                            <span class="item-price">25 <button class="add-to-cart-btn" data-name="KIMCHI LOADED FRIES"
+                                    data-price="25"><i class="fa-solid fa-plus"></i></button></span>
+                        </div>
+                        <p class="item-desc">Kimchi spicy sauce, pork, cheese on string fries</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <span class="item-name">SEAFOOD PANCAKE</span>
+                            <span class="item-price">25 <button class="add-to-cart-btn" data-name="SEAFOOD PANCAKE"
+                                    data-price="25"><i class="fa-solid fa-plus"></i></button></span>
+                        </div>
+                        <p class="item-desc">Seafood, mixed veg and egg</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 3: DRINKS -->
+            <div class="menu-col">
+                <div class="menu-box">
+                    <h2 class="box-title">DRINKS <br><span class="box-subtitle">Something for thirsty</span></h2>
+
+                    <div class="category-header">ALCOHOL</div>
+
+                    <div class="menu-item compact">
+                        <div class="item-header">
+                            <span class="item-name">SOJU <span class="item-size">(Distilled rice drink)</span></span>
+                            <span class="item-price">17 <button class="add-to-cart-btn" data-name="SOJU"
+                                    data-price="17"><i class="fa-solid fa-plus"></i></button></span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item compact">
+                        <div class="item-header">
+                            <span class="item-name">FLAVORED SOJU</span>
+                            <span class="item-price">18 <button class="add-to-cart-btn" data-name="FLAVORED SOJU"
+                                    data-price="18"><i class="fa-solid fa-plus"></i></button></span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item compact">
+                        <div class="item-header">
+                            <span class="item-name">MAKGEOLLI <span class="item-size">(Rice Wine)</span></span>
+                            <span class="item-price">18 <button class="add-to-cart-btn" data-name="MAKGEOLLI"
+                                    data-price="18"><i class="fa-solid fa-plus"></i></button></span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item compact">
+                        <div class="item-header">
+                            <span class="item-name">KOREAN BEER (CASS)</span>
+                            <span class="item-price">9 <button class="add-to-cart-btn" data-name="KOREAN BEER (CASS)"
+                                    data-price="9"><i class="fa-solid fa-plus"></i></button></span>
+                        </div>
+                    </div>
+
+                    <div class="category-header mt-4">NON ALCOHOL</div>
+
+                    <div class="menu-item compact">
+                        <div class="item-header">
+                            <span class="item-name">BONG BONG <span class="item-size">(Grape Drink)</span></span>
+                            <span class="item-price">4 <button class="add-to-cart-btn" data-name="BONG BONG"
+                                    data-price="4"><i class="fa-solid fa-plus"></i></button></span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item compact">
+                        <div class="item-header">
+                            <span class="item-name">LEMON LINE & BITTER</span>
+                            <span class="item-price">5 <button class="add-to-cart-btn" data-name="LEMON LINE & BITTER"
+                                    data-price="5"><i class="fa-solid fa-plus"></i></button></span>
+                        </div>
+                    </div>
+
+                    <div class="byo-badge-container">
+                        <div class="byo-text">BYO</div>
+                        <div class="byo-sub">WINE ONLY<br>SORRY NO BEER</div>
+                        <div class="byo-price">10/BOT</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Image Gallery Marquee -->
+    <section class="gallery-marquee">
+        <div class="marquee-track">
+            <!-- Duplicated images for seamless scrolling -->
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Sushi/Sashimi" class="marquee-img">
+            <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Korean BBQ" class="marquee-img">
+            <img src="https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Bibimbap" class="marquee-img">
+            <img src="https://images.unsplash.com/photo-1580651315530-69c8e0026377?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Pancake" class="marquee-img">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Banchan" class="marquee-img">
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Sushi/Sashimi" class="marquee-img">
+            <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Korean BBQ" class="marquee-img">
+            <img src="https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Bibimbap" class="marquee-img">
+        </div>
+    </section>
+
+    <!-- Reservation Widget -->
+    <section id="reservation" class="reservation-section">
+        <div class="container reservation-container">
+            <div class="reservation-box">
+                <h2 class="res-title">BOOK A TABLE</h2>
+                <p class="res-subtitle">Join us for an unforgettable K-BBQ experience.</p>
+                <form class="res-form" action="#" method="POST">
+                    <div class="form-row">
+                        <input type="date" class="form-input" required>
+                        <select class="form-input" required>
+                            <option value="" disabled selected>Time</option>
+                            <option value="17:00">5:00 PM</option>
+                            <option value="18:00">6:00 PM</option>
+                            <option value="19:00">7:00 PM</option>
+                            <option value="20:00">8:00 PM</option>
+                            <option value="21:00">9:00 PM</option>
+                        </select>
+                        <select class="form-input" required>
+                            <option value="" disabled selected>Guests</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5">5+ People</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <input type="text" placeholder="Full Name" class="form-input" required>
+                        <input type="tel" placeholder="Phone Number" class="form-input" required>
+                    </div>
+                    <button type="submit" class="btn btn-invert res-submit">CONFIRM RESERVATION</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <div class="logo">
+                    <div class="logo-circle">
+                        <i class="fa-solid fa-user-chef"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-name">JUSIK</span>
+                        <span class="logo-sub">KOREAN RESTAURANT</span>
+                    </div>
+                </div>
+                <p class="footer-tagline">Something for thirsty</p>
+            </div>
+            <div class="footer-center">
+                <p>Shop 1, 39-47 Peel Street, West Melbourne</p>
+                <p>Phone: 042 865 9227</p>
+            </div>
+            <div class="footer-right">
+                <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

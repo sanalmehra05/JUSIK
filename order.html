@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Online | JUSIK</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo+Condensed:wght@700&family=Inter:wght@300;400&family=Montserrat:wght@900&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-circle">
+                    <i class="fa-solid fa-user-chef"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-name">JUSIK</span>
+                    <span class="logo-sub">KOREAN RESTAURANT</span>
+                </div>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html#home" class="nav-link">Home</a>
+                <a href="index.html#menu" class="nav-link">Menu</a>
+                <a href="index.html#contact" class="nav-link">Contact</a>
+                <a href="order.html" class="nav-link" style="color: var(--accent-red);">Order Online</a>
+            </nav>
+
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Order Header Section -->
+    <section class="order-hero">
+        <div class="container">
+            <h1 class="heading">ORDER ONLINE</h1>
+            <p class="body-text">Delicious authentic Korean BBQ and classic dishes, ready for takeaway or delivery.</p>
+        </div>
+    </section>
+
+    <!-- Categories Navigation -->
+    <div class="category-nav-wrapper">
+        <div class="container">
+            <nav class="category-nav">
+                <a href="#small-bits" class="category-link">SMALL BITS</a>
+                <a href="#mordern-k" class="category-link">MORDERN-K</a>
+                <a href="#pan-cake" class="category-link">PAN CAKE</a>
+                <a href="#korean-bbq-set" class="category-link">KOREAN BBQ SET</a>
+                <a href="#stone-bowl-rice" class="category-link">STONE BOWL RICE</a>
+                <a href="#fried-chicken" class="category-link">FRIED CHICKEN</a>
+                <a href="#classic-korean" class="category-link">CLASSIC KOREAN</a>
+                <a href="#k-stew" class="category-link">K-STEW</a>
+                <a href="#alcohol" class="category-link">ALCOHOL</a>
+                <a href="#non-alcohol" class="category-link">NON ALCOHOL</a>
+                <a href="#house-wine" class="category-link">HOUSE WINE</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Order Menu Grid -->\n
+    <section class="order-section container" id="small-bits">
+        <h2 class="order-category-title">SMALL BITS</h2>
+        <div class="order-grid">
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Bulgogi Salad">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Bulgogi Salad</h3>
+                    <p class="order-card-desc">Green green with bulgogi topping</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$18.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="BULGOGI SALAD" data-price="18">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Calamari Rings">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Calamari Rings</h3>
+                    <p class="order-card-desc">Crunchy calamari rings in tartar sauce</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$15.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="CALAMARI RINGS" data-price="15">Add
+                            to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Corn Cheese">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Corn Cheese</h3>
+                    <p class="order-card-desc">Sweet corn with melted mozzarella</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$15.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="CORN CHEESE" data-price="15">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Vegie Dumpling">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Vegie Dumpling</h3>
+                    <p class="order-card-desc">Pan fried dumpling on vinaigrette</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$11.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="VEGIE DUMPLING" data-price="11">Add
+                            to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Bowl of Chips">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Bowl of Chips</h3>
+                    <p class="order-card-desc">French fried potato strips</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$9.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="BOWL OF CHIPS" data-price="9">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="order-section container" id="mordern-k">
+        <h2 class="order-category-title">MORDERN-K</h2>
+        <div class="order-grid">
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://images.unsplash.com/photo-1580651315530-69c8e0026377?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Kimchi Loaded Fries">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Kimchi Loaded Fries</h3>
+                    <p class="order-card-desc">Kimchi spicy sauce, cheese on french fries</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$25.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="KIMCHI LOADED FRIES"
+                            data-price="25">Add to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Quesadilla">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Quesadilla</h3>
+                    <p class="order-card-desc">Choice of bulgogi / spicy pork / kimchi</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$27.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="QUESADILLA" data-price="27">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="order-section container" id="pan-cake">
+        <h2 class="order-category-title">PAN CAKE</h2>
+        <div class="order-grid">
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Grilled Okonomiyaki">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Grilled Okonomiyaki</h3>
+                    <p class="order-card-desc">Seafood with mayo katsu sauce & fish flake</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$29.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="GRILLED OKONOMIYAKI"
+                            data-price="29">Add to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Seafood Pancake">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Seafood Pancake</h3>
+                    <p class="order-card-desc">Seafood, mixed vege and egg</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$25.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="SEAFOOD PANCAKE" data-price="25">Add
+                            to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Kimchi Pancake">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Kimchi Pancake</h3>
+                    <p class="order-card-desc">Kimchi, mixed vege and egg</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$24.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="KIMCHI PANCAKE" data-price="24">Add
+                            to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="order-section container" id="korean-bbq-set">
+        <h2 class="order-category-title">KOREAN BBQ SET</h2>
+        <div class="order-grid">
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Marinated Galbi">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Marinated Galbi</h3>
+                    <p class="order-card-desc">Premium sliced short rib beef with bone</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$99.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="MARINATED GALBI" data-price="99">Add
+                            to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Meat of the Day">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Meat of the Day</h3>
+                    <p class="order-card-desc">Chef's premium meat selection</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$99.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="MEAT OF THE DAY" data-price="99">Add
+                            to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Pork Belly">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Pork Belly</h3>
+                    <p class="order-card-desc">Thick sliced pork belly</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$85.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="PORK BELLY" data-price="85">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Bulgogi Brother">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Bulgogi Brother</h3>
+                    <p class="order-card-desc">Marinated sweet bulgogi and spicy bulgogi</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$85.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="BULGOGI BROTHER" data-price="85">Add
+                            to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="order-section container" id="stone-bowl-rice">
+        <h2 class="order-category-title">STONE BOWL RICE</h2>
+        <div class="order-grid">
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Beef Bulgogi">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Beef Bulgogi</h3>
+                    <p class="order-card-desc">Soy marinated sliced beef in vegie</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$25.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="BEEF BULGOGI" data-price="25">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Spicy Pork">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Spicy Pork</h3>
+                    <p class="order-card-desc">Chili marinated sliced pork in vegie</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$27.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="SPICY PORK" data-price="27">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Spicy Seafood">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Spicy Seafood</h3>
+                    <p class="order-card-desc">Assorted seafood in spicy sauce in vegie</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$27.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="SPICY SEAFOOD" data-price="27">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Tofu & Kim-Chi">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Tofu & Kim-Chi</h3>
+                    <p class="order-card-desc">Taco tofu with stir fried kimchi in vegie</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$25.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="TOFU & KIM-CHI" data-price="25">Add
+                            to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="order-section container" id="fried-chicken">
+        <h2 class="order-category-title">FRIED CHICKEN</h2>
+        <div class="order-grid">
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Ultra Crispy">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Ultra Crispy</h3>
+                    <p class="order-card-desc">Classic fried chicken</p>
+
+                    <div class="order-card-footer split-footer">
+                        <button class="btn btn-primary add-to-cart-btn sm-btn" data-name="ULTRA CRISPY (Half)"
+                            data-price="23"> Add Half $23</button>
+                        <button class="btn btn-primary add-to-cart-btn sm-btn" data-name="ULTRA CRISPY (Whole)"
+                            data-price="37"> Add Whole $37</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Bloody Sweet">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Bloody Sweet</h3>
+                    <p class="order-card-desc">Sweet & spicy gochujang sauce</p>
+
+                    <div class="order-card-footer split-footer">
+                        <button class="btn btn-primary add-to-cart-btn sm-btn" data-name="BLOODY SWEET (Half)"
+                            data-price="24"> Add Half $24</button>
+                        <button class="btn btn-primary add-to-cart-btn sm-btn" data-name="BLOODY SWEET (Whole)"
+                            data-price="39.9"> Add Whole $39.9</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Wonder Soy">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Wonder Soy</h3>
+                    <p class="order-card-desc">Garlic infused soy sauce</p>
+
+                    <div class="order-card-footer split-footer">
+                        <button class="btn btn-primary add-to-cart-btn sm-btn" data-name="WONDER SOY (Half)"
+                            data-price="24"> Add Half $24</button>
+                        <button class="btn btn-primary add-to-cart-btn sm-btn" data-name="WONDER SOY (Whole)"
+                            data-price="39.9"> Add Whole $39.9</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Mad Chill">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Mad Chill</h3>
+                    <p class="order-card-desc">Hot hot, hot, hot and hot</p>
+
+                    <div class="order-card-footer split-footer">
+                        <button class="btn btn-primary add-to-cart-btn sm-btn" data-name="MAD CHILL (Half)"
+                            data-price="25"> Add Half $25</button>
+                        <button class="btn btn-primary add-to-cart-btn sm-btn" data-name="MAD CHILL (Whole)"
+                            data-price="39.9"> Add Whole $39.9</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Mix + Match">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Mix + Match</h3>
+                    <p class="order-card-desc">Your choice of 2 flavours * whole chicken</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$39.90</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="MIX + MATCH" data-price="39.9">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="order-section container" id="classic-korean">
+        <h2 class="order-category-title">CLASSIC KOREAN</h2>
+        <div class="order-grid">
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Spicy Sea Snail Noodles">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Spicy Sea Snail Noodles</h3>
+                    <p class="order-card-desc">Sea snail, assorted vege, noodles, spicy sauce</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$49.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="SPICY SEA SNAIL NOODLES"
+                            data-price="49">Add to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                        alt="Cheese Bul-Dak">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Cheese Bul-Dak</h3>
+                    <p class="order-card-desc">Super spicy chicken covered with melted cheese</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$34.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="CHEESE BUL-DAK" data-price="34">Add
+                            to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Tteok-Bokki">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Tteok-Bokki</h3>
+                    <p class="order-card-desc">Rice cake & fish cake in chili sauce</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$25.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="TTEOK-BOKKI" data-price="25">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Japche With a Lot">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Japche With a Lot</h3>
+                    <p class="order-card-desc">Stir fried glass noodle with vegies soy</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$34.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="JAPCHE WITH A LOT"
+                            data-price="34">Add to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Dubu-Kimchi">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Dubu-Kimchi</h3>
+                    <p class="order-card-desc">Tofu, stir fried kimchi with pork</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$34.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="DUBU-KIMCHI" data-price="34">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="order-section container" id="k-stew">
+        <h2 class="order-category-title">K-STEW</h2>
+        <div class="order-grid">
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Spicy Beef Tripe Stew">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Spicy Beef Tripe Stew</h3>
+                    <p class="order-card-desc">Beef tripe, tofu, offal, sesame seeds and vege</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$54.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="SPICY BEEF TRIPE STEW"
+                            data-price="54">Add to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Spicy Seafood Stew">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Spicy Seafood Stew</h3>
+                    <p class="order-card-desc">Boiling spicy seafood soup assorted egg egg</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$54.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="SPICY SEAFOOD STEW"
+                            data-price="54">Add to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="order-section container" id="alcohol">
+        <h2 class="order-category-title">ALCOHOL</h2>
+        <div class="order-grid">
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Soju">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Soju</h3>
+                    <p class="order-card-desc">Distilled rice drink, 17% ABV</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$17.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="SOJU" data-price="17">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Flavored Soju">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Flavored Soju</h3>
+                    <p class="order-card-desc">14% ABV</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$18.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="FLAVORED SOJU" data-price="18">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Makgeolli">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Makgeolli</h3>
+                    <p class="order-card-desc">Korean Rice Wine, 6% ABV</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$18.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="MAKGEOLLI" data-price="18">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Korean Beer">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Korean Beer</h3>
+                    <p class="order-card-desc"></p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$9.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="KOREAN BEER" data-price="9">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Asahi">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Asahi</h3>
+                    <p class="order-card-desc">Japanese beer</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$9.50</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="ASAHI" data-price="9.5">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Apple Cider">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Apple Cider</h3>
+                    <p class="order-card-desc"></p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$9.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="APPLE CIDER" data-price="9">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="order-section container" id="non-alcohol">
+        <h2 class="order-category-title">NON ALCOHOL</h2>
+        <div class="order-grid">
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Bong Bong">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Bong Bong</h3>
+                    <p class="order-card-desc">Grape drink</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$4.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="BONG BONG" data-price="4">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Lemon Lime & Bitter">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Lemon Lime & Bitter</h3>
+                    <p class="order-card-desc"></p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$5.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="LEMON LIME & BITTER"
+                            data-price="5">Add to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Assorted Soft Drink">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Assorted Soft Drink</h3>
+                    <p class="order-card-desc">Coke, Coke Zero, Sprite, Fanta</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$4.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="ASSORTED SOFT DRINK"
+                            data-price="4">Add to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Spring Water">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Spring Water</h3>
+                    <p class="order-card-desc"></p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$3.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="SPRING WATER" data-price="3">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Sparkling Water">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Sparkling Water</h3>
+                    <p class="order-card-desc"></p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$5.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="SPARKLING WATER" data-price="5">Add
+                            to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="order-section container" id="house-wine">
+        <h2 class="order-category-title">HOUSE WINE</h2>
+        <div class="order-grid">
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="Red">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">Red</h3>
+                    <p class="order-card-desc">Cabernet Sauvignon 150ml</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$8.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="RED" data-price="8">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-card-img">
+                    <img src="https://placehold.co/400x200/fafafa/1B4D3E?text=JUSIK+DISH" alt="White">
+                </div>
+                <div class="order-card-body">
+                    <h3 class="order-card-title">White</h3>
+                    <p class="order-card-desc">Sauvignon Blanc 150ml</p>
+
+                    <div class="order-card-footer">
+                        <span class="order-card-price">$8.00</span>
+                        <button class="btn btn-primary add-to-cart-btn" data-name="WHITE" data-price="8">Add to
+                            Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <div class="logo">
+                    <div class="logo-circle">
+                        <i class="fa-solid fa-user-chef"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-name">JUSIK</span>
+                        <span class="logo-sub">KOREAN RESTAURANT</span>
+                    </div>
+                </div>
+                <p class="footer-tagline">Something for thirsty</p>
+            </div>
+            <div class="footer-center">
+                <p>Shop 1, 39-47 Peel Street, West Melbourne</p>
+                <p>Phone: 042 865 9227</p>
+            </div>
+            <div class="footer-right">
+                <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Cart Button -->
+    <div id="cartToggle" class="cart-toggle">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span id="cartBadge" class="cart-badge">0</span>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div id="cartOverlay" class="cart-overlay"></div>
+    <div id="cartSidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2>YOUR CART</h2>
+            <button id="closeCartBtn" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cartItemsContainer">
+            <div class="empty-cart-msg">Your cart is empty.</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>TOTAL</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button id="checkoutBtn" class="btn btn-primary w-100 mt-4 disabled">CHECKOUT</button>
+        </div>
+    </div>
+
+    <!-- Checkout Success Modal -->
+    <div id="checkoutModal" class="checkout-modal">
+        <div class="checkout-modal-content">
+            <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h2>ORDER PLACED</h2>
+            <p>Thank you! Your demo order has been confirmed.</p>
+            <button id="closeModalBtn" class="btn btn-primary mt-4">CONTINUE</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
